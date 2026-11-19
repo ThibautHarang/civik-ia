@@ -36,7 +36,9 @@
 // v226 (13/11/2026) : le PDF des conditions générales du 24/10 est remplacé par un tirage sur fond blanc (même adresse, texte
 // inchangé) ; sans nouvelle version, un visiteur qui a déjà le PDF crème le garderait, ce cache sert les PDF en premier.
 // v228 (19/11/2026) : les adresses de commune (/{slug}/) passent toujours par le réseau (ADR 0063), liste générée depuis le registre ;
-// sans nouvelle version, un visiteur garderait en cache l'ancienne page de renvoi servie à ces adresses.
+// sans nouvelle version, un visiteur garderait en cache l'ancienne page de renvoi servie à ces adresses. Dans la même version
+// (relecture de sécurité du 19/11/2026) : une requête d'une autre origine (api.civik-ia.fr, polices) ou qui porte un en-tête
+// Authorization n'est plus interceptée, donc jamais mise en cache (des réponses de l'API, espace agent compris, y restaient).
 const CACHE_NAME = 'civik-ia-v228-communes-reseau-2026-11-19';
 const STATIC_ASSETS = [
   '/site-civik-ia.html',
@@ -138,6 +140,16 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
 
+  // Relecture de sécurité du 19/11/2026 : une requête d'une autre origine (https://api.civik-ia.fr/api/..., appelée aussi
+  // depuis l'espace agent, polices, mesures) n'est jamais interceptée, et une requête authentifiée jamais mise en cache :
+  // le réseau gère, le navigateur suit les en-têtes de la réponse.
+  if (url.origin !== self.location.origin) {
+    return;
+  }
+  if (request.headers.has('Authorization')) {
+    return;
+  }
+
   // BYPASS COMPLET : l'app multi-persona (/preview/, /app/, /portrait/, /demo.html)
   // doit toujours passer par le réseau. Le SW ne doit JAMAIS intercepter.
   // Sinon le browser servirait l'ancienne version cachée (mobile cassé).
@@ -154,8 +166,9 @@ self.addEventListener('fetch', (event) => {
     return; // laisse le réseau gérer normalement
   }
 
-  // API calls (chat, stats) → network-first, fallback cache ; GET seulement (P8, 20/10/2026 : un POST, comme la route
-  // des formulaires api.civik-ia.fr/api/site/contact, passe par la branche suivante, réseau seul, sans tentative de cache)
+  // API calls (chat, stats) → network-first, fallback cache ; GET seulement (P8, 20/10/2026 : un POST passe par la branche
+  // suivante, réseau seul, sans tentative de cache). Depuis le 19/11/2026, seule l'origine du site arrive ici : la route des
+  // formulaires api.civik-ia.fr/api/site/contact et tout appel à api.civik-ia.fr sortent plus haut, sans interception.
   if (url.pathname.startsWith('/api/') && request.method === 'GET') {
     event.respondWith(networkFirst(request));
     return;

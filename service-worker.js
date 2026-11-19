@@ -35,7 +35,9 @@
 // v222 (07/11/2026) : textes de confidentialité des formulaires reliés à l'outil interne de suivi, après la v221 du comparatif.
 // v226 (13/11/2026) : le PDF des conditions générales du 24/10 est remplacé par un tirage sur fond blanc (même adresse, texte
 // inchangé) ; sans nouvelle version, un visiteur qui a déjà le PDF crème le garderait, ce cache sert les PDF en premier.
-const CACHE_NAME = 'civik-ia-v227-politique-marches-2026-11-18';
+// v228 (19/11/2026) : les adresses de commune (/{slug}/) passent toujours par le réseau (ADR 0063), liste générée depuis le registre ;
+// sans nouvelle version, un visiteur garderait en cache l'ancienne page de renvoi servie à ces adresses.
+const CACHE_NAME = 'civik-ia-v228-communes-reseau-2026-11-19';
 const STATIC_ASSETS = [
   '/site-civik-ia.html',
   // /demo.html et /demo retirés du précache v19 : page prospection avec iframes live,
@@ -55,6 +57,57 @@ const STATIC_ASSETS = [
 // garde qui tienne.
 const SW_BYPASS_PREFIXES = ['/preview/', '/app/', '/portrait/', '/interne/', '/c-film/', '/commun/', '/conseil/', '/atelier/', '/test-ia/'];
 const SW_BYPASS_EXACT = ['/demo.html', '/demo', '/', '/index.html'];
+
+// Adresses de commune (ADR 0063) : l'application Marianne est servie a https://civik-ia.fr/{slug}/.
+// Bloc ecrit par tools/flotte-guard/contournement-sw.mjs depuis le registre des communes.
+// >>> SW_BYPASS_COMMUNES genere par tools/flotte-guard/contournement-sw.mjs depuis le registre (ADR 0063), ne pas editer
+const SW_BYPASS_COMMUNES = [
+  '/aix-les-bains/',
+  '/aix-les-bains-73100/',
+  '/brive/',
+  '/demo-aynac/',
+  '/demo-brive-la-gaillarde/',
+  '/demo-bures-sur-yvette/',
+  '/demo-saint-etienne-l-allier/',
+  '/demo-thore-la-rochette/',
+  '/demo-vauvert/',
+  '/demo-villeneuve-les-ormes-36999/',
+  '/lieurey/',
+  '/lieurey-27560/',
+  '/lunay/',
+  '/lunay-41360/',
+  '/mallemort/',
+  '/mallemort-13370/',
+  '/marseillan-34340/',
+  '/neuville-sur-saone/',
+  '/neuville-sur-saone-69250/',
+  '/rigny-le-ferron/',
+  '/rigny-le-ferron-10160/',
+  '/rive-de-gier/',
+  '/rive-de-gier-42800/',
+  '/saint-chamond/',
+  '/saint-chamond-42400/',
+  '/saint-etienne-l-allier/',
+  '/saint-germain-au-mont-dor/',
+  '/saint-germain-au-mont-dor-69650/',
+  '/serignan/',
+  '/serignan-34410/',
+  '/tarare/',
+  '/tarare-69170/',
+  '/thore-la-rochette/',
+  '/thore-la-rochette-41100/',
+  '/vauvert/',
+  '/villenave-d-ornon/',
+  '/villenave-d-ornon-33140/',
+  '/villeneuve-les-ormes/',
+];
+// <<< fin du bloc genere SW_BYPASS_COMMUNES
+
+// Vrai si le chemin est l'adresse d'une commune ou en dessous ('/tarare/', '/tarare/elu/', et
+// '/tarare' sans barre finale). Ecrite a la main : l'autotest en isole le texte pour l'evaluer.
+function estAdresseDeCommune(pathname) {
+  return SW_BYPASS_COMMUNES.some(c => pathname.startsWith(c) || pathname === c.slice(0, -1));
+}
 
 // Installation : pr\u00e9-cache des assets statiques
 self.addEventListener('install', (event) => {
@@ -93,6 +146,12 @@ self.addEventListener('fetch', (event) => {
   }
   if (SW_BYPASS_EXACT.includes(url.pathname)) {
     return; // /demo.html → redirect 302 nginx, ne pas cacher
+  }
+  // ADR 0063 : l'application est servie a l'adresse de la commune (/{slug}/) et la petite
+  // page de renvoi qui y vivait ne doit jamais etre gardee en cache (boucle avec /preview/).
+  // Toute adresse de commune passe par le reseau ; la liste suit le registre (bloc genere).
+  if (estAdresseDeCommune(url.pathname)) {
+    return; // laisse le réseau gérer normalement
   }
 
   // API calls (chat, stats) → network-first, fallback cache ; GET seulement (P8, 20/10/2026 : un POST, comme la route

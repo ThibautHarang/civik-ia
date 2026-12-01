@@ -161,6 +161,33 @@
 </script>
 </head>
 <body data-page="accueil">
+<!-- Carte « Pitch Nuit des réseaux » de la page d'accueil (01/12/2026). Se pose juste après <body>. Elle ne s'affiche que jusqu'au jeudi 03/12/2026 au soir, puis ce bloc peut être retiré. -->
+<style>
+.pitch-ndr{position:fixed;inset:0;z-index:995;display:grid;align-items:start;justify-items:center;padding:max(96px,12vh) 16px 16px;background:rgba(6,9,32,.66);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.pitch-ndr[hidden]{display:none}
+.pitch-ndr__carte{width:min(100%,440px);box-sizing:border-box;padding:26px 24px 20px;border-radius:24px;background:#000091;color:#fff;text-align:left;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 24px 60px rgba(0,0,30,.55)}
+.pitch-ndr__lieu{margin:0;font:600 14px/1.2 "Inter","Inter Fallback",Arial,sans-serif;letter-spacing:.02em;color:#c9d1f5}
+.pitch-ndr__t{margin:10px 0 0;font:800 clamp(34px,10vw,44px)/1.04 "Poppins","Poppins Fallback",Arial,sans-serif;letter-spacing:-.035em;color:#fff}
+.pitch-ndr__p{margin:14px 0 0;font:500 17px/1.4 "Inter","Inter Fallback",Arial,sans-serif;color:#e4e8fb}
+.pitch-ndr__voir{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;margin-top:22px;border-radius:9999px;background:#F4A261;color:#0A0F2C;font:700 19px/1 "Inter","Inter Fallback",Arial,sans-serif;text-decoration:none}
+.pitch-ndr__voir svg{width:22px;height:22px}
+.pitch-ndr__fermer{display:block;width:100%;min-height:48px;margin-top:8px;padding:0;border:0;background:none;color:#e4e8fb;font:600 15px/1 "Inter","Inter Fallback",Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.pitch-ndr__voir:focus-visible,.pitch-ndr__fermer:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<div class="pitch-ndr" id="pitch-ndr" role="dialog" aria-modal="true" aria-labelledby="pitch-ndr-t" hidden>
+  <div class="pitch-ndr__carte">
+    <p class="pitch-ndr__lieu">Toulouse, 1er décembre 2026</p>
+    <p class="pitch-ndr__t" id="pitch-ndr-t">Pitch Nuit des réseaux</p>
+    <p class="pitch-ndr__p">«&nbsp;La RAG au ventre&nbsp;», le support de la présentation de Civik-ia.</p>
+    <a class="pitch-ndr__voir" href="/nuit-des-reseaux/">Voir le support <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button type="button" class="pitch-ndr__fermer">Continuer vers le site</button>
+  </div>
+</div>
+<script>
+(function(){var c=document.getElementById('pitch-ndr');if(!c||new Date()>=new Date('2026-12-04T00:00:00+01:00'))return;
+c.hidden=false;function fermer(){c.hidden=true;document.removeEventListener('keydown',touche)}function touche(e){if(e.key==='Escape')fermer()}
+c.querySelector('.pitch-ndr__fermer').addEventListener('click',fermer);c.addEventListener('click',function(e){if(e.target===c)fermer()});document.addEventListener('keydown',touche)})();
+</script>
 <a class="evitement" href="#clair">Passer le film</a>
 <button type="button" class="evitement" data-arret-animations>Arrêter les animations</button>
 

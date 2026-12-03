@@ -39,7 +39,9 @@
 // sans nouvelle version, un visiteur garderait en cache l'ancienne page de renvoi servie à ces adresses. Dans la même version
 // (relecture de sécurité du 19/11/2026) : une requête d'une autre origine (api.civik-ia.fr, polices) ou qui porte un en-tête
 // Authorization n'est plus interceptée, donc jamais mise en cache (des réponses de l'API, espace agent compris, y restaient).
-const CACHE_NAME = 'civik-ia-v228-communes-reseau-2026-11-19';
+// v229 (03/12/2026) : lots SEO 1 et 2 (sept sections et FAQ élargie du guide chatbot-mairie, H1 du livre blanc, liens
+// internes, logo unique des données structurées) ; pages de signalement et de suivi citoyen retirées.
+const CACHE_NAME = 'civik-ia-v229-seo-lots-1-2-2026-12-03';
 const STATIC_ASSETS = [
   '/site-civik-ia.html',
   // /demo.html et /demo retirés du précache v19 : page prospection avec iframes live,

@@ -23,7 +23,7 @@
 # Prix (hors taxes, grille du 14/10/2026) : abonnement 69 € par mois jusqu'à 4 999 habitants, puis un centime
 #   par mois et par habitant au-delà de 5 000, 500 € par mois au plus ; mise en service à partir de 999 €.
 #
-# 44 page(s), aucune page de commune : depuis l'ADR 0045 le sitemap
+# 45 page(s), aucune page de commune : depuis l'ADR 0045 le sitemap
 # n'en declare aucune, et ce fichier n'a pas d'autre source.
 
 ## Civik-ia : l’IA pour les collectivités
@@ -31,6 +31,11 @@ URL : https://civik-ia.fr/
 Resume : Civik-ia aide communes et intercommunalités à adopter l'IA : le droit, les financements, la formation des agents, et Marianne pour vos habitants.
 
 Civik-ia : l’IA pour les collectivités
+Toulouse, 1er décembre 2026
+Pitch Nuit des réseaux
+« La RAG au ventre », le support de la présentation de Civik-ia.
+Voir le support
+Continuer vers le site
 Passer le film
 Arrêter les animations
 Civik-ia
@@ -810,6 +815,7 @@ Multicanal : site, application mobile, QR code ✓ Inclus ± Partiel ± Partiel
 IA souveraine affichée : modèle français, hébergement UE ✓ Inclus ± Partiel ± Partiel
 Aucun compte ni application imposés au citoyen ✓ Inclus ✗ Pas prévu pour cela ± Partiel
 ✓ inclus ± partiel, en option ou selon éditeur ✗ pas prévu pour cela Lecture par grandes familles d'outils du marché 2026
+Les critères à vérifier avant de choisir un chatbot de mairie sont détaillés dans le guide, avec les questions à poser à un fournisseur.
 Voir le comparatif nominatif détaillé (dydu, Citia, PanneauPocket, Generia)
 Le cerveau de Marianne est européen
 Hébergement chez OVHcloud, dans l'Union européenne, et moteur de Mistral AI, société française. Le lieu de calcul du modèle n'est pas fixé par contrat
@@ -2131,7 +2137,7 @@ Les banques de test contiennent des questions pièges dont la seule réponse jus
 Une batterie d’attaques est rejouée après chaque modification des consignes du modèle, de l’authentification ou du serveur web.
 Marianne se présente comme une intelligence artificielle dès son premier message, comme le prévoit l’article 50 du règlement européen sur l’intelligence artificielle, applicable depuis le 2 août 2026.
 Civik-ia ne publie pas de taux de justesse tant qu’aucune commune n’a Marianne en service : les mesures portent sur des communes de test.
-La page RAG pour une mairie décrit ce que cette mesure prouve et ce qu’elle ne prouve pas ; le cadre est sur la page guichet citoyen IA .
+La page RAG pour une mairie décrit ce que cette mesure prouve et ce qu’elle ne prouve pas ; le cadre est sur la page du chatbot citoyen . La même méthode vaut pour un chatbot collectivité , quand plusieurs services répondent.
 Questions fréquentes
 Combien de questions faut-il pour tester un chatbot de mairie ?
 Plusieurs centaines.
@@ -2592,7 +2598,7 @@ Selon la Commission, l’exception prévue quand il est évident qu’on parle �
 Cette information ne remplace pas celle du RGPD.
 L’article 13 du RGPD demande à la mairie, responsable du traitement, d’informer les habitants sur le traitement de leurs questions, dans des mentions distinctes.
 Les deux peuvent se trouver au même endroit : la bulle d’accueil dit que l’outil est une IA, et un lien mène aux mentions de la mairie.
-Les critères d’un assistant qui répond à partir des seules sources de la mairie sont décrits sur la page guichet citoyen IA .
+Les critères d’un assistant qui répond à partir des seules sources de la mairie sont décrits sur la page du chatbot citoyen . Les mêmes obligations valent pour un chatbot collectivité , au-delà de la seule mairie.
 Les textes que la mairie publie
 L’article 50, paragraphe 4, vise la mairie elle-même.
 Un texte généré ou modifié par IA, publié pour informer le public sur une question d’intérêt public, doit indiquer qu’il a été généré par IA.
@@ -3380,7 +3386,7 @@ Accueil
 Chatbot Mairie
 Chatbot mairie : le guide complet pour les DGS et secrétaires de mairie
 Un chatbot de mairie répond par écrit aux questions des habitants, à toute heure, à partir des informations publiées par la commune. Pour le choisir, vérifiez d’où viennent ses réponses et s’il cite la page source, ce qu’il dit quand il ne sait pas, où sont hébergées les données, son prix complet et la façon dont il se pose sur le site de la mairie.
-Mis à jour le 23 octobre 2026 . Par Thibaut Harang , fondateur de Civik-ia. Une IA a tenu le stylo, j’ai tenu la gomme. IA à l’écrit, humain au contrôle Préparé avec l’aide d’une IA, relu et signé par Thibaut Harang le 23/10/2026.
+Mis à jour le 3 décembre 2026 . Par Thibaut Harang , fondateur de Civik-ia. Une IA a tenu le stylo, j’ai tenu la gomme. IA à l’écrit, humain au contrôle Préparé avec l’aide d’une IA, relu et signé par Thibaut Harang le 23/10/2026.
 Tester la démo
 Le prix d’un chatbot
 Pourquoi un chatbot en mairie ?
@@ -3391,6 +3397,34 @@ Chatbot IA ou chatbot à règles : ce qui change pour une mairie
 Un chatbot à règles associe la phrase de l’habitant à l’une des intentions qu’on lui a décrites à l’avance. Selon Le Monde Informatique (7 septembre 2020), le chatbot d’une ville de Seine-Saint-Denis, en ligne depuis janvier 2019, reconnaît 300 intentions et 2 700 tournures de questions. Quand la phrase n’entre dans aucune intention, l’outil ne comprend pas, et l’habitant le voit tout de suite.
 Un chatbot IA rédige sa réponse à partir de documents. Il comprend des phrases que personne n’avait prévues. Son défaut est moins visible : la CNIL rappelle que ces systèmes « peuvent générer des résultats inexacts qui peuvent, pourtant, paraître plausibles » ( questions-réponses du 18 juillet 2024 ).
 Pour une mairie, la question à poser change. Avec un chatbot à règles, elle demande quelles phrases sont prévues. Avec un chatbot IA, elle demande d’où vient la réponse et ce que fait l’outil quand il ne sait pas. Les critères ci-dessous répondent à la seconde : une source citée, un refus quand elle manque, un test avant l’ouverture. La page tester un chatbot de mairie décrit la méthode.
+Les familles d’outils proposées aux mairies
+Les offres faites aux communes se rangent en cinq familles. Aucune n’est meilleure en soi : elles ne répondent pas à la même demande. Aucun éditeur n’est nommé ici ; les offres nommées, avec leur date de relevé, sont dans le comparatif chatbot mairie 2026 .
+Famille d’outils
+Son principe
+Sa limite
+À qui elle convient
+Les outils à règles
+Chaque question prévue est rattachée à une intention écrite à l’avance, et la réponse est fixe
+Hors des phrases prévues, l’outil ne comprend pas ; chaque nouveau sujet demande une écriture
+Une commune qui veut un parcours court, entièrement maîtrisé, sur peu de sujets
+Les assistants qui répondent à partir de sources
+L’outil retrouve la page qui porte l’information au moment de la question et rédige sa réponse à partir d’elle
+La qualité tient à celle des sources ; sans obligation de citer sa page, une réponse fausse peut paraître juste
+Une commune dont le site est tenu à jour et qui veut couvrir large. Marianne, éditée par Civik-ia, est de cette famille
+Les callbots
+La même mécanique au téléphone, avec reconnaissance de la parole et voix de synthèse
+Aucune page à ouvrir, rien à relire : ce qui a été dit se contrôle plus difficilement
+Une commune dont la charge arrive d’abord par le standard
+Les plateformes de relation à l’usager
+Un ensemble (demandes, rendez-vous, suivi, statistiques) dont le chatbot est un module parmi d’autres
+Le changement porte sur l’organisation de l’accueil entière ; la sortie et la récupération des données se vérifient avant de signer
+Une ville qui refond son accueil et ses démarches en même temps
+Les bases pré-remplies
+Un stock de questions et de réponses communes à toutes les mairies, livré au départ, adapté ensuite
+Une réponse générale ne vaut pas pour une commune tant que la règle locale n’y est pas écrite
+Une commune qui veut ouvrir vite sur les sujets nationaux, avant de traiter ses règles locales
+Une variante traverse plusieurs familles : des réponses écrites et validées à l’avance, servies telles quelles, sans rédaction par l’IA. Le risque d’erreur de rédaction disparaît ; le travail d’écriture et de mise à jour revient à la commune, question par question.
+Une offre appartient rarement à une seule famille. La question qui compte est l’origine de la réponse servie à l’habitant : une page du site, une fiche écrite à la main, ou la mémoire générale d’un modèle. La grille de lecture plus bas la pose par écrit.
 Les critères essentiels pour choisir un chatbot mairie
 Six points de vigilance pour les DGS et secrétaires de mairie. Chaque critère a un impact direct sur la réussite du projet. Pour les écrire dans une consultation ou une lettre de commande, voir le cahier des charges d’un chatbot de mairie .
 Souveraineté et RGPD
@@ -3441,6 +3475,21 @@ Une mise en service mesurée
 Avant l’ouverture aux habitants : inventaire du site, base de connaissances, 300 questions de test jugées contre leur page source, validation par vos agents. Une seule fois ; le détail des six étapes est sur notre page prix .
 Zéro friction citoyen
 Pas d’inscription. Pas de compte. Pas de cookie de suivi. Le citoyen arrive sur le chatbot, pose sa question, obtient sa réponse. Point. C’est une décision stratégique fondamentale : chaque obstacle à l’entrée fait perdre des utilisateurs. Un chatbot que personne n’utilise ne sert à rien. L’accessibilité universelle est la condition de la réussite du projet.
+Trois questions à un chatbot de mairie, sur une commune fictive
+Les échanges ci-dessous sont construits sur Villeneuve-les-Ormes, la commune fictive de la démonstration. Marianne est en test : aucune commune ne l’a en service, et aucun de ces échanges n’a eu lieu dans une mairie réelle. Ils montrent la forme attendue d’une réponse, la page citée, et le refus quand le site ne publie rien.
+Question de l’habitant
+Réponse de Marianne
+Page citée sous la réponse
+Bonsoir, comment inscrire mon fils à la cantine pour septembre ?
+Bonsoir. Les inscriptions à la restauration scolaire se font sur le portail famille jusqu’au 10 août. Il vous faut le livret de famille, un justificatif de domicile et l’avis d’imposition pour le calcul du tarif. Le service scolaire répond au 02 61 91 40 00
+Restauration scolaire, site de la commune, page relue la nuit précédente
+J’ai besoin d’un abri de jardin de 12 m², quelle démarche ?
+Pour un abri de jardin de 5 à 20 m², une déclaration préalable de travaux est obligatoire (formulaire Cerfa 13703). Elle est gratuite et vérifie la conformité au plan local d’urbanisme. Au-delà de 20 m², c’est un permis de construire
+Urbanisme, déclaration préalable, site de la commune, page relue la nuit précédente
+Puis-je réserver la salle des fêtes pour un anniversaire le 31 décembre ?
+Le site de la commune ne publie pas les conditions de location de la salle des fêtes pour le 31 décembre. Je préfère ne pas inventer la réponse. Le secrétariat de mairie la donne au 02 61 91 40 00, du lundi au vendredi de 9 h à 12 h
+Aucune : l’information n’est pas publiée, et Marianne le dit
+Villeneuve-les-Ormes est une commune fictive. La démonstration répond en direct sur sa base de connaissances : tester la démo .
 Un chatbot sur le site de la mairie : comment l’intégrer
 Avec ou sans site internet communal, le déploiement s’adapte à votre situation.
 Marianne se propose aux habitants de cinq façons, toutes mises en place par Civik-ia. La commune n’a rien à développer ni à installer.
@@ -3451,10 +3500,27 @@ Une application que l’habitant installe sur l’écran d’accueil de son tél
 Un cadre (iframe) dans une page du site municipal, sur demande.
 Un module à insérer dans toutes les pages du site, sous forme de bouton flottant, n’est pas encore disponible. Marianne sur WhatsApp et sur Messenger est à venir.
 Si votre commune n’a pas de site internet, la page dédiée en tient lieu : elle se partage par QR code et devient souvent le premier service en ligne de la mairie, disponible 24 h/24. Le prix d’un chatbot de mairie est conçu pour rester sous le seuil de dispense de procédure. Si votre question porte sur le téléphone, voir callbot mairie ou chatbot : que choisir .
+Chatbot du site de la mairie : les pages qu’il lit
+Brancher un chatbot sur le site officiel, c’est en faire la source de ses réponses. Le site ne change pas ; c’est l’assistant qui le lit.
+Aucun développement n’est demandé à la commune ni à son prestataire web. Le chatbot lit les pages publiques du site, en tire sa base de connaissances, et répond sur une page dédiée que la mairie partage. Le site municipal garde ses pages, son outil de publication et son prestataire.
+Ce que Marianne lit :
+Les pages publiques du site officiel de la commune, telles qu’elles sont publiées.
+Les documents mis en ligne et liés depuis ces pages : arrêtés, comptes rendus de conseil municipal, règlements, documents d’urbanisme. Sur les actes, les noms et les adresses de particuliers sont masqués avant toute réponse.
+Les fiches écrites pendant la mise en service , avec la mairie, pour ce que le site ne tranche pas, et validées par elle avant l’ouverture.
+Ce que Marianne ne lit pas : les espaces privés et les comptes usagers, les logiciels métiers de la mairie, sa messagerie, ses réseaux sociaux, et les sites d’autres collectivités. Une source hors du site, comme service-public.fr ou les numéros d’urgence, se décide avec chaque mairie ; quand elle est servie, la réponse signale qu’elle ne vient pas du site de la commune.
+La fraîcheur suit celle du site. Un site sous WordPress est relu chaque nuit : une page publiée ou modifiée dans la journée entre dans la base le lendemain, sans ressaisie par les agents. Pour les autres outils de publication, dont TYPO3, le lecteur est en test. Si la relecture constate une anomalie de volume, la base de la veille reste servie.
+Un site incomplet donne donc un chatbot incomplet. Avant d’ouvrir, l’inventaire des sources dit ce que le site publie, ce qu’il ne publie pas, et ce qui reste à écrire : c’est la première des six étapes de la mise en service. La page base de connaissances d’une mairie détaille ce travail, et la page préparer ses données avant une IA vaut quel que soit l’outil retenu.
 Chatbot pour une ville : quelles différences avec une petite commune
 Le même moteur, dimensionné selon la population et l’organisation des services.
 Pour une ville de 5 000 à 20 000 habitants, le volume de sollicitations change d’échelle : plusieurs services municipaux (état civil, urbanisme, scolaire, technique) reçoivent chacun leurs demandes. Marianne répond pour tous ces services à partir du même site officiel, et la mise en service associe les agents de chaque service à la validation des réponses.
 Chez Civik-ia, l’abonnement coûte à partir de 69 € HT par mois, selon la taille de la commune. Ce qui fait le prix d’un chatbot de mairie est détaillé sur notre page dédiée. Dans tous les cas, le socle est identique : modèle de Mistral AI, société française, hébergement chez OVHcloud, aucun compte demandé à l’habitant.
+Chatbot de ville : ce qui change au-delà de 5 000 habitants
+Trois choses changent avec la taille : le volume des demandes, le nombre de services qui y répondent, la validation des réponses. Le moteur, lui, ne change pas.
+Les volumes. Les retours publiés donnent des ordres de grandeur. Localtis (27 mars 2023) rapporte 500 appels par jour en moyenne au standard d’une ville des Yvelines, Le Monde Informatique (7 septembre 2020) 2 500 utilisateurs uniques par mois pour le chatbot d’une ville de Seine-Saint-Denis. Ces chiffres disent ce qu’ils mesurent ; ils ne disent pas ce que votre ville recevrait. Comptez vos appels une semaine avant de décider.
+Les services. Dans une ville, l’état civil, l’urbanisme, le scolaire, le technique et la vie associative publient chacun leurs pages et reçoivent chacun leurs demandes. Le chatbot répond sur l’ensemble à partir du même site officiel, mais la relecture se répartit : chaque service relit les réponses qui le concernent, et c’est son chef de service qui les valide. La mise en service se cale sur cette organisation, service par service.
+Le travail préalable. Marianne a été construite et mesurée sur nos déploiements de test, dont aucun n’est un service ouvert aux habitants. Elle y a lu plus de trois mille pages de sites officiels et plus de six cents actes (arrêtés, délibérations, documents scannés), rédigé plus de dix mille fiches de connaissance, puis répondu à plus de six mille questions de test, dont plus de trois mille réponses relues et jugées avant tout déploiement. Ces chiffres sont des planchers relevés au 13 novembre 2026, ils ne disent rien du travail que demanderait votre commune. Le détail d’une mise en service est sur la page prix .
+Le budget. L’abonnement part de 69 € HT par mois et suit la population ; la mise en service est facturée une seule fois, à la validation écrite de la version de référence. Ce qui compte pour une ville, c’est le total sur toute la durée du contrat, reconductions comprises, comparé au seuil de 60 000 € HT (dispense de procédure, R. 2122-8, depuis le 01/04/2026).
+La couverture de Marianne aujourd’hui. La grille publiée va jusqu’à 49 999 habitants. Au-delà de 50 000 habitants, pour une intercommunalité ou pour un département, Marianne n’est pas proposée en abonnement : le besoin change de nature, et le prix comme le périmètre s’établissent sur devis. La mutualisation à l’échelle d’une intercommunalité est traitée à part.
 Chatbot pour une collectivité ou un service public
 Pour une intercommunalité, un département ou une région, la difficulté change : les compétences se répartissent entre plusieurs collectivités, et l’habitant pose souvent sa question à la mauvaise structure. Trois choix décident : la source qui fait foi pour chaque compétence, la personne qui valide les réponses, l’orientation vers la collectivité compétente. Un syndicat ou un établissement public qui ouvre un chatbot à ses usagers se pose les mêmes questions. Le détail est dans l’article chatbot IA pour une collectivité ou un service public . Marianne est conçue pour une commune.
 Agent conversationnel, assistant virtuel : de quoi parle-t-on ?
@@ -3462,6 +3528,49 @@ Les mots changent d’un fournisseur à l’autre pour désigner des outils proc
 Dans une mairie, « agent municipal » désigne d’abord un fonctionnaire ou un contractuel de la commune. Un agent municipal IA est un programme qui répond par écrit au nom de la mairie, sans prendre de décision et sans remplacer l’agent du guichet. Il n’instruit aucun dossier et ne délivre aucun acte.
 Un guichet citoyen IA est la forme de ces outils qui s’engage sur ses sources : il répond à partir des sources officielles de la mairie, cite la page de chaque réponse et dit quand il ne sait pas. Marianne, de Civik-ia, est conçue ainsi, pour les habitants. L’espace mairie, réservé aux agents et aux élus, n’est pas encore ouvert.
 Le mot « agent » a aussi pris un sens technique : un programme d’IA qui enchaîne des actions seul, comme remplir un formulaire ou envoyer un courriel. Marianne n’agit pas ainsi : elle répond et donne sa source, et les démarches restent faites par l’habitant ou par la mairie.
+Agent conversationnel de mairie : les questions à poser avant de s’y fier
+Agent conversationnel de mairie et chatbot de mairie désignent le même objet : un programme qui répond par écrit, au nom de la commune, à partir de ce qu’elle publie. Les six questions ci-dessous valent pour l’habitant qui s’en sert comme pour la mairie qui le choisit.
+Un agent conversationnel de mairie donne une information déjà publiée : un horaire, une pièce à fournir, une date limite, le service à joindre. Il n’instruit aucun dossier et ne délivre aucun acte. Les mêmes outils se vendent aussi sous les noms d’assistant virtuel, de robot conversationnel ou d’agent de dialogue ; ce qui les sépare tient à l’origine de leurs réponses.
+Une réponse d’agent conversationnel vous dit ce que la commune publie. Elle ne vaut ni décision, ni accusé de réception, ni engagement de la mairie. Pour un dossier, l’interlocuteur reste le service compétent.
+D’où vient la réponse, et de quand
+Un agent conversationnel de mairie utile donne la page qui porte l’information, et la date à laquelle elle a été lue. Chez Civik-ia, Marianne répond à partir du site officiel de la commune et cite la page de chaque réponse ; un site sous WordPress est relu chaque nuit, et pour les autres outils de publication, dont TYPO3, le lecteur est en test. Une réponse sans page citée ne se vérifie pas.
+Les demandes qu’il traite
+Horaires et contacts, état civil, collecte des déchets, scolaire et périscolaire, urbanisme, vie associative, salles et agenda, aides et solidarité : les thèmes couverts sont ceux que la commune publie. Un agent conversationnel de mairie oriente sur ces sujets. Il ne remplit pas un formulaire à votre place, ne prend pas de rendez-vous et ne suit pas un dossier personnel.
+Joindre un agent de la mairie
+Demandez comment on sort du dialogue. Marianne indique le service à joindre et la marche à suivre publiée par la commune ; elle ne transfère pas vers un agent en direct, et le dire ainsi évite une attente inutile. D’autres outils proposent un relais vers un agent pendant les heures d’ouverture : faites-le montrer pendant la démonstration.
+Le bon canal pour vos pièces
+Une pièce d’identité, un avis d’imposition, un numéro de dossier n’ont pas à être écrits dans un dialogue. Marianne ne demande ni compte ni nom, et les questions reconnues comme portant sur un thème sensible ne sont pas écrites dans la base. Pour transmettre une pièce, passez par le guichet, le courrier ou le service en ligne indiqué par la commune. La page les données à ne pas envoyer à une IA détaille ce point.
+Les cas où la mairie reste l’interlocuteur
+Une situation particulière, un litige, un délai qui court, une pièce manquante dans un dossier déposé : la réponse dépend alors du dossier, pas de la page du site. Un agent conversationnel de mairie répond sur la règle générale et passe à côté de l’exception. Quand la décision vous engage, appelez ou passez en mairie.
+Vérifier une réponse soi-même
+Quatre gestes suffisent. Posez une question dont vous connaissez la réponse, ouvrez la page citée, regardez sa date, puis reposez la même question autrement. Si la réponse change sans que la page ait changé, l’outil rédige au lieu de citer.
+Côté mairie, ces questions reviennent à l’achat, et elles se posent par écrit au fournisseur. La grille de lecture plus haut les reprend ligne par ligne ; la méthode pour juger les réponses avant l’ouverture est sur la page tester un chatbot de mairie .
+Chatbot public ou assistant interne aux agents
+Deux outils différents sont vendus sous le même mot. Le premier répond aux habitants, le second aide les agents dans leur travail. Ils n’ont ni les mêmes sources, ni les mêmes données, ni le même responsable de la réponse.
+Point de comparaison
+Chatbot public, pour les habitants
+Assistant interne, pour les agents
+Qui pose les questions
+Les habitants, sans compte ni rendez-vous, à toute heure
+Les agents et les élus, depuis leur poste, pendant le service
+Les sources
+Ce que la commune publie : pages du site officiel, documents mis en ligne, actes
+Les documents de travail : procédures, modèles de courrier, notes, dossiers en cours
+Les données en jeu
+La question écrite par l’habitant, sans nom ni compte demandé
+Des pièces d’instruction, souvent nominatives, couvertes par le RGPD et le secret professionnel
+Qui valide les réponses
+Les agents de la mairie, avant l’ouverture aux habitants, puis sur les vraies questions
+L’agent qui lit, à chaque usage : la réponse reste un brouillon jusqu’à sa relecture
+En cas de doute
+L’outil dit que le site ne publie pas l’information et oriente vers la mairie
+L’agent retourne à la source et tranche ; rien ne sort sous l’en-tête de la mairie sans lui
+Le risque principal
+Une réponse fausse lue par un habitant, en public, sans témoin
+Un brouillon erroné signé par la commune, ou une pièce sensible envoyée à un outil hors de son cadre
+Le choix se fait sur le problème à régler. Pour alléger le standard et l’accueil, c’est le chatbot public : les questions répétitives trouvent leur réponse sans passer par un agent. Pour gagner du temps sur la rédaction et la recherche dans les procédures, c’est l’assistant interne, avec un cadre écrit sur ce qui peut y être déposé. Une commune peut ouvrir les deux ; l’un ne fait pas le travail de l’autre.
+Pour une petite commune, le chatbot public se mesure avant l’ouverture et se corrige sur les vraies questions. L’assistant interne demande, lui, une règle écrite sur les documents autorisés, relue avec le délégué à la protection des données. Les outils d’IA pour une secrétaire de mairie sont traités sur une page dédiée.
+Chez Civik-ia, Marianne est un chatbot public, pour les habitants. L’espace mairie, tableau de bord de la commune, n’est pas encore ouvert. Civik-ia n’édite pas d’assistant de rédaction pour les agents.
 Questions fréquentes
 Les réponses aux questions que se posent les DGS et secrétaires de mairie avant de déployer un chatbot.
 Qu’est-ce qu’un agent conversationnel pour une mairie ?
@@ -3476,6 +3585,48 @@ Chez Civik-ia, l’abonnement d’un chatbot IA pour une commune rurale de moins
 Le chatbot remplace-t-il les agents de mairie ?
 +
 Non. Le chatbot prend en charge les questions répétitives qui représentent une grande part des sollicitations : horaires, déchets, urbanisme, pièces à fournir. Les agents sont ainsi libérés pour se concentrer sur l’accueil social, l’accompagnement des personnes fragiles et les dossiers complexes qui nécessitent un contact humain. C’est un outil de soutien, pas de remplacement.
+Que se passe-t-il quand le chatbot ne sait pas répondre ?
++
+Il doit le dire. Marianne est conçue pour répondre que le site de la commune ne publie pas l’information, et pour indiquer comment joindre la mairie, sans compléter avec la mémoire générale du modèle. Un outil qui trouve toujours quelque chose à répondre est un outil qui invente : demandez à voir ce refus pendant la démonstration.
+Un chatbot de mairie peut-il se tromper sur une démarche ?
++
+Oui. La CNIL rappelle que ces systèmes « peuvent générer des résultats inexacts qui peuvent, pourtant, paraître plausibles » ( questions-réponses du 18 juillet 2024 ). D’où la page citée sous chaque réponse de Marianne, que vous pouvez ouvrir et lire. Avant l’ouverture aux habitants, 300 questions de test sont jugées contre leur page source, et les erreurs trouvées sont corrigées puis remesurées.
+Le chatbot peut-il se connecter aux logiciels de la mairie ?
++
+Marianne lit le site officiel de la commune et les documents qui y sont publiés. Elle ne se connecte ni au logiciel d’état civil, ni à la gestion de la relation usager, ni à la messagerie de la mairie. Un habitant ne peut donc pas y suivre l’avancement de son dossier personnel : il est orienté vers le service qui le traite.
+Le chatbot peut-il enregistrer un signalement ?
++
+Marianne ne l’enregistre pas. Elle indique le service à joindre et la marche à suivre publiée par la commune, un formulaire en ligne ou un numéro. Le dépôt du signalement se fait par les canaux de la mairie, qui en garde la trace et la réponse.
+Le chatbot est-il accessible à tous ?
++
+Marianne s’utilise sans compte, sans inscription et sans application à installer, sur téléphone comme sur ordinateur. Les réponses sont en texte, lisible et copiable, avec le lien de la page citée. Une commune soumise au référentiel général d’amélioration de l’accessibilité demande au fournisseur sa déclaration et son audit, pour le chatbot comme pour le reste de son site.
+Peut-on utiliser un assistant d’IA généraliste comme chatbot de mairie ?
++
+Un assistant généraliste répond à partir de ce qu’il a appris et de ce qu’il trouve en ligne, sans périmètre fixé par la commune. Il cite rarement la page municipale qui fait foi, et personne ne valide ses réponses avant qu’un habitant les lise. Pour un service rendu au nom de la mairie, le périmètre des sources, le refus et la validation s’écrivent avant l’ouverture.
+Faut-il entraîner un modèle avec les données de la commune ?
++
+Non. Marianne retrouve la page au moment de la question et rédige sa réponse à partir d’elle : le modèle n’est pas entraîné sur les documents de la commune. Une page corrigée aujourd’hui donne une réponse corrigée dès la relecture suivante, sans réentraînement et sans ressaisie par les agents.
+Le chatbot enregistre-t-il mes questions ?
++
+Marianne ne demande ni compte ni nom. Les questions reconnues comme portant sur un thème sensible ne sont pas écrites dans la base ; le texte des autres en est effacé au bout de 90 jours. La mairie, responsable du traitement, décide de ce qui est conservé avec son délégué à la protection des données, et l’écrit dans son registre.
+Que faire si le chatbot donne deux réponses différentes ?
++
+Ouvrez les pages citées sous les deux réponses. La page de la commune fait foi ; le chatbot ne fait que la reprendre. Si les deux pages se contredisent, signalez-le à la mairie : elle tranche et corrige sa source, et la réponse suit. La page quelle source officielle fait foi dit laquelle l’emporte.
+Une réponse du chatbot remplace-t-elle un courrier officiel ?
++
+Non. Une réponse est une information publiée : elle ne décide rien. Elle ne vaut ni accusé de réception, ni autorisation, ni engagement de la commune, et elle ne fait courir aucun délai. Pour une demande qui ouvre un droit, le courrier, le téléservice ou le guichet restent la voie.
+Quelle est la différence entre un chatbot et un callbot ?
++
+Le chatbot répond par écrit, le callbot au téléphone, par la parole. L’écrit laisse une trace et une page à ouvrir ; la parole convient aux appels qui arrivent pendant et hors des heures d’ouverture. Le choix se fait sur la charge à alléger, le standard ou le guichet. La page callbot mairie ou chatbot : que choisir compare les deux.
+Peut-on tester un chatbot de mairie avant de s’engager ?
++
+Oui, et c’est le moment où l’on juge. Demandez une démonstration sur les pages de votre commune, avec des questions choisies par vos agents : une dont vous connaissez la réponse, une règle locale qui surprend, une à laquelle le site ne répond pas. La démonstration de Marianne tourne sur une commune fictive, sans inscription.
+Un chatbot de mairie est-il utile dans une commune de 500 habitants ?
++
+Le nombre d’appels répétitifs et les heures d’ouverture pèsent plus que la population. Dans une commune où la mairie ouvre deux demi-journées par semaine, l’habitant qui cherche un horaire ou une pièce à fournir le soir n’a personne à joindre. L’abonnement commence à 69 € HT par mois. La page chatbot pour une commune rurale traite ce cas.
+Un chatbot de mairie fonctionne-t-il sans site internet ?
++
+Oui. La page dédiée tient alors lieu de site : elle se partage par lien, par QR code et dans le bulletin municipal. Les informations de la commune sont écrites en fiches pendant la mise en service, avec la mairie, puis validées par elle avant l’ouverture aux habitants.
 Comment installer le chatbot sur le site de la mairie ?
 +
 Le déploiement standard se fait par une page dédiée à l’adresse civik-ia.fr/nom-de-la-commune, mise en ligne par nos soins et immédiatement partageable depuis le site de la mairie (lien ou bouton), par QR code ou dans le bulletin municipal. Une intégration en cadre (iframe) dans une page du site municipal est possible sur demande. Aucune compétence technique n’est requise côté mairie : la mise en service est réalisée par Civik-ia. Les habitants peuvent aussi installer Marianne sur l’écran d’accueil de leur téléphone. Un module à insérer dans toutes les pages du site n’est pas encore disponible.
@@ -3525,7 +3676,7 @@ contact@civik-ia.fr
 thibaut.harang@civik-ia.fr
 LinkedIn de Thibaut Harang
 Centre d’aide
-© 2026 Civik-ia · SASU au capital de 1 000 € · SIREN 103 568 416 · RCS Narbonne
+© 2026 Civik-ia · SASU · SIREN 103 568 416 · RCS Narbonne · capital social de 1 000 €
 Mentions légales et conditions d’utilisation
 Confidentialité
 CGV
@@ -3557,7 +3708,7 @@ Demander un devis
 En bref
 En 2026, le prix d’un chatbot de mairie se compare sur toute la durée du contrat, mise en service et reconductions comprises. Chez Civik-ia, l’abonnement suit la taille de la commune (69 € HT par mois jusqu’à 4 999 habitants, puis 69 € plus un centime par mois pour chaque habitant au-delà de 5 000, 500 € HT par mois au plus, abonnement annuel), et la mise en service, facturée une seule fois, se chiffre à partir de 999 € HT ; l’ensemble est conçu pour rester sous le seuil des marchés publics. Calculez le prix pour votre commune .
 Le vrai coût d’un chatbot de mairie
-Un prix de chatbot se compare sur toute la durée du contrat, mise en service et reconductions comprises. Voici les quatre postes à lire dans un devis, avec les prix de Civik-ia.
+Un prix de chatbot se compare sur toute la durée du contrat, mise en service et reconductions comprises. Voici les quatre postes à lire dans un devis, avec les prix de Civik-ia. Avant de comparer deux prix, lisez ce qu’un chatbot de mairie doit savoir faire .
 69 €/mois
 Jusqu’à 4 999 habitants
 119 €/mois
@@ -4433,7 +4584,7 @@ Depuis le 2 août 2026, un système qui dialogue avec le public doit informer la
 5. Faut-il une analyse d’impact (AIPD) ?
 Pour un assistant qui informe sur les horaires et les démarches, elle n’est en général pas obligatoire ; elle le devient si l’outil traite des données sensibles de façon systématique, croise des fichiers ou profile les habitants. La mairie en décide. Pour Marianne, Civik-ia remet avant l’ouverture les éléments de cette analyse : description du traitement, mesures de sécurité, risques identifiés.
 Pour certains systèmes d’IA à haut risque, le règlement européen sur l’IA demandera aussi à la commune, à partir du 2 décembre 2027, une analyse d’impact sur les droits fondamentaux .
-La différence entre un chatbot généraliste et un outil qui répond à partir des seules sources de la mairie est décrite sur la page guichet citoyen IA .
+La différence entre un chatbot généraliste et un outil qui répond à partir des seules sources de la mairie est décrite sur la page du chatbot citoyen .
 Les pièges spécifiques de l’IA générative
 Attention : un assistant grand public utilisé tel quel (ChatGPT, Claude, Gemini) n’est pas conçu pour répondre au nom d’une mairie. Ses conditions, ses lieux de traitement et ses éventuels transferts hors de l’Union européenne s’examinent avant tout usage sur des données d’habitants ; la CNIL demande des garanties supplémentaires pour tout transfert hors de l’Union (questions-réponses du 18 juillet 2024). Voir aussi quelles données ne jamais envoyer à un modèle .
 Souveraineté technologique : le choix structurant
@@ -5483,7 +5634,7 @@ Contact
 Tester Marianne
 Accueil Marianne Conseil et formation Atelier Contact Gérer les cookies
 Livre Blanc · Édition 2026
-Le guide du chatbot IA pour mairies françaises
+Sept exigences pour un chatbot IA de mairie
 Douze pages pour savoir ce qu’un assistant IA de mairie doit faire, ce qu’il coûte, et ce qu’il faut exiger avant de signer. Sans témoignage ni chiffre invérifiable : des exigences, une check-list et des questions à poser
 Sept exigences pour un assistant de mairie, et comment les vérifier en démonstration
 Trois familles d’outils comparées, ligne par ligne
@@ -5538,6 +5689,7 @@ Un scénario construit sur une commune de démonstration. Aucun retour de commun
 À poser à tout fournisseur, Civik-ia compris, et trois questions pour décider
 9. Marianne en bref
 Fonctionnement, canaux disponibles et à venir, tarifs
+Le guide du chatbot de mairie reprend ces exigences en ligne, avec les prix et les questions à poser.
 Civik-ia
 Communiquer, conseiller, créer. Pour les communes et les intercommunalités.
 Le site
@@ -6577,6 +6729,12 @@ CGV
 RGPD
 Accessibilité
 Gérer les cookies
+
+## Civik-ia : l'IA utile aux collectivités, du diagnostic à l'outil
+URL : https://civik-ia.fr/presentation/
+Resume : Civik-ia aide votre collectivité à lancer son premier projet d'IA, de l'état des lieux jusqu'à l'outil. Exemples à essayer sur une commune fictive.
+
+Civik-ia : l'IA utile aux collectivités, du diagnostic à l'outil
 
 ## Le test IA des collectivités · 8 questions, 2 minutes · Civik-ia
 URL : https://civik-ia.fr/test-ia/

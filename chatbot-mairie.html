@@ -54,14 +54,14 @@
         "@type": "Organization",
         "@id": "https://civik-ia.fr/#organisation",
         "name": "Civik-ia",
-        "url": "https://civik-ia.fr",
+        "url": "https://civik-ia.fr/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://civik-ia.fr/logo-civik-ia.png"
+          "url": "https://civik-ia.fr/assets/icones/icon-512.png"
         }
       },
       "datePublished": "2026-04-15",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-03",
       "mainEntityOfPage": "https://civik-ia.fr/chatbot-mairie.html",
       "image": "https://civik-ia.fr/assets/partage/marianne-2026-10-19b.jpg"
     }
@@ -103,6 +103,118 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Non. Le chatbot prend en charge les questions répétitives qui représentent une grande part des sollicitations : horaires, déchets, urbanisme, pièces à fournir. Les agents sont ainsi libérés pour se concentrer sur l’accueil social, l’accompagnement des personnes fragiles et les dossiers complexes qui nécessitent un contact humain. C’est un outil de soutien, pas de remplacement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il quand le chatbot ne sait pas répondre ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il doit le dire. Marianne est conçue pour répondre que le site de la commune ne publie pas l'information, et pour indiquer comment joindre la mairie, sans compléter avec la mémoire générale du modèle. Un outil qui trouve toujours quelque chose à répondre est un outil qui invente : demandez à voir ce refus pendant la démonstration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un chatbot de mairie peut-il se tromper sur une démarche ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. La CNIL rappelle que ces systèmes « peuvent générer des résultats inexacts qui peuvent, pourtant, paraître plausibles » (questions-réponses du 18 juillet 2024). D'où la page citée sous chaque réponse de Marianne, que vous pouvez ouvrir et lire. Avant l'ouverture aux habitants, 300 questions de test sont jugées contre leur page source, et les erreurs trouvées sont corrigées puis remesurées."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le chatbot peut-il se connecter aux logiciels de la mairie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marianne lit le site officiel de la commune et les documents qui y sont publiés. Elle ne se connecte ni au logiciel d'état civil, ni à la gestion de la relation usager, ni à la messagerie de la mairie. Un habitant ne peut donc pas y suivre l'avancement de son dossier personnel : il est orienté vers le service qui le traite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le chatbot peut-il enregistrer un signalement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marianne ne l'enregistre pas. Elle indique le service à joindre et la marche à suivre publiée par la commune, un formulaire en ligne ou un numéro. Le dépôt du signalement se fait par les canaux de la mairie, qui en garde la trace et la réponse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le chatbot est-il accessible à tous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marianne s'utilise sans compte, sans inscription et sans application à installer, sur téléphone comme sur ordinateur. Les réponses sont en texte, lisible et copiable, avec le lien de la page citée. Une commune soumise au référentiel général d'amélioration de l'accessibilité demande au fournisseur sa déclaration et son audit, pour le chatbot comme pour le reste de son site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on utiliser un assistant d'IA généraliste comme chatbot de mairie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un assistant généraliste répond à partir de ce qu'il a appris et de ce qu'il trouve en ligne, sans périmètre fixé par la commune. Il cite rarement la page municipale qui fait foi, et personne ne valide ses réponses avant qu'un habitant les lise. Pour un service rendu au nom de la mairie, le périmètre des sources, le refus et la validation s'écrivent avant l'ouverture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il entraîner un modèle avec les données de la commune ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Marianne retrouve la page au moment de la question et rédige sa réponse à partir d'elle : le modèle n'est pas entraîné sur les documents de la commune. Une page corrigée aujourd'hui donne une réponse corrigée dès la relecture suivante, sans réentraînement et sans ressaisie par les agents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le chatbot enregistre-t-il mes questions ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marianne ne demande ni compte ni nom. Les questions reconnues comme portant sur un thème sensible ne sont pas écrites dans la base ; le texte des autres en est effacé au bout de 90 jours. La mairie, responsable du traitement, décide de ce qui est conservé avec son délégué à la protection des données, et l'écrit dans son registre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que faire si le chatbot donne deux réponses différentes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ouvrez les pages citées sous les deux réponses. La page de la commune fait foi ; le chatbot ne fait que la reprendre. Si les deux pages se contredisent, signalez-le à la mairie : elle tranche et corrige sa source, et la réponse suit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Une réponse du chatbot remplace-t-elle un courrier officiel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Une réponse est une information publiée : elle ne décide rien. Elle ne vaut ni accusé de réception, ni autorisation, ni engagement de la commune, et elle ne fait courir aucun délai. Pour une demande qui ouvre un droit, le courrier, le téléservice ou le guichet restent la voie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la différence entre un chatbot et un callbot ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le chatbot répond par écrit, le callbot au téléphone, par la parole. L'écrit laisse une trace et une page à ouvrir ; la parole convient aux appels qui arrivent pendant et hors des heures d'ouverture. Le choix se fait sur la charge à alléger, le standard ou le guichet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on tester un chatbot de mairie avant de s'engager ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, et c'est le moment où l'on juge. Demandez une démonstration sur les pages de votre commune, avec des questions choisies par vos agents : une dont vous connaissez la réponse, une règle locale qui surprend, une à laquelle le site ne répond pas. La démonstration de Marianne tourne sur une commune fictive, sans inscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un chatbot de mairie est-il utile dans une commune de 500 habitants ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le nombre d'appels répétitifs et les heures d'ouverture pèsent plus que la population. Dans une commune où la mairie ouvre deux demi-journées par semaine, l'habitant qui cherche un horaire ou une pièce à fournir le soir n'a personne à joindre. L'abonnement commence à 69 € HT par mois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un chatbot de mairie fonctionne-t-il sans site internet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. La page dédiée tient alors lieu de site : elle se partage par lien, par QR code et dans le bulletin municipal. Les informations de la commune sont écrites en fiches pendant la mise en service, avec la mairie, puis validées par elle avant l'ouverture aux habitants."
           }
         },
         {
@@ -1164,7 +1276,7 @@
             </div>
             <h1>Chatbot mairie&nbsp;: le guide complet pour les DGS et secrétaires de mairie</h1>
             <p class="hero-pillar-subtitle">Un chatbot de mairie répond par écrit aux questions des habitants, à toute heure, à partir des informations publiées par la commune. Pour le choisir, vérifiez d’où viennent ses réponses et s’il cite la page source, ce qu’il dit quand il ne sait pas, où sont hébergées les données, son prix complet et la façon dont il se pose sur le site de la mairie.</p>
-            <p class="hero-pillar-meta"><span>Mis à jour le <time datetime="2026-10-23">23 octobre 2026</time>.</span> <span>Par <a href="/conseil/">Thibaut Harang</a>, fondateur de Civik-ia.</span><!-- mention-ia --><span class="mia mia--nuit"><span class="mia__ligne">Une IA a tenu le stylo, j’ai tenu la gomme.</span> <span class="mia__tampon"><button type="button" class="mia__bouton" aria-expanded="false" aria-controls="mia-detail"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14.6L4.6 8.4C4.4 6.6 5.3 4.6 6.1 3.2H9.9C10.7 4.6 11.6 6.6 11.4 8.4Z"/><path d="M6.1 3.2V1.6H9.9V3.2M8 14.6V9.4"/><circle cx="8" cy="8.4" r=".95"/><path d="M9.6 4.9L10.4 6.3M9.9 10.3L10.6 9.1"/></svg><span class="mia__texte">IA à l’écrit, humain au contrôle</span></button> <span class="mia__detail" id="mia-detail" role="note">Préparé avec l’aide d’une IA, relu et signé par Thibaut Harang le 23/10/2026.</span></span></span><!-- /mention-ia --></p>
+            <p class="hero-pillar-meta"><span>Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time>.</span> <span>Par <a href="/conseil/">Thibaut Harang</a>, fondateur de Civik-ia.</span><!-- mention-ia --><span class="mia mia--nuit"><span class="mia__ligne">Une IA a tenu le stylo, j’ai tenu la gomme.</span> <span class="mia__tampon"><button type="button" class="mia__bouton" aria-expanded="false" aria-controls="mia-detail"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14.6L4.6 8.4C4.4 6.6 5.3 4.6 6.1 3.2H9.9C10.7 4.6 11.6 6.6 11.4 8.4Z"/><path d="M6.1 3.2V1.6H9.9V3.2M8 14.6V9.4"/><circle cx="8" cy="8.4" r=".95"/><path d="M9.6 4.9L10.4 6.3M9.9 10.3L10.6 9.1"/></svg><span class="mia__texte">IA à l’écrit, humain au contrôle</span></button> <span class="mia__detail" id="mia-detail" role="note">Préparé avec l’aide d’une IA, relu et signé par Thibaut Harang le 23/10/2026.</span></span></span><!-- /mention-ia --></p>
             <div class="hero-ctas">
                 <a href="demo.html" class="btn-primary" data-cta="hero-demo">Tester la démo</a>
                 <a href="chatbot-mairie-prix.html" class="btn-secondary-outline" data-cta="hero-prix">Le prix d’un chatbot</a>
@@ -1197,6 +1309,66 @@
                 <p>Un chatbot à règles associe la phrase de l’habitant à l’une des intentions qu’on lui a décrites à l’avance. Selon Le Monde Informatique (7 septembre 2020), le chatbot d’une ville de Seine-Saint-Denis, en ligne depuis janvier 2019, reconnaît 300 intentions et 2&nbsp;700 tournures de questions. Quand la phrase n’entre dans aucune intention, l’outil ne comprend pas, et l’habitant le voit tout de suite.</p>
                 <p>Un chatbot IA rédige sa réponse à partir de documents. Il comprend des phrases que personne n’avait prévues. Son défaut est moins visible&nbsp;: la CNIL rappelle que ces systèmes «&nbsp;peuvent générer des résultats inexacts qui peuvent, pourtant, paraître plausibles&nbsp;» (<a href="https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">questions-réponses du 18 juillet 2024</a>).</p>
                 <p>Pour une mairie, la question à poser change. Avec un chatbot à règles, elle demande quelles phrases sont prévues. Avec un chatbot IA, elle demande d’où vient la réponse et ce que fait l’outil quand il ne sait pas. Les critères ci-dessous répondent à la seconde&nbsp;: une source citée, un refus quand elle manque, un test avant l’ouverture. La page <a href="/tester-un-chatbot-de-mairie.html">tester un chatbot de mairie</a> décrit la méthode.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAMILLES D'OUTILS DU MARCHE (03/12/2026)
+         ============================================ -->
+    <section class="section-comparatif" id="familles-outils">
+        <div class="container">
+            <h2 class="section-title fade-in">Les familles d’outils proposées aux mairies</h2>
+            <p class="section-subtitle fade-in">Les offres faites aux communes se rangent en cinq familles. Aucune n’est meilleure en soi&nbsp;: elles ne répondent pas à la même demande. Aucun éditeur n’est nommé ici&nbsp;; les offres nommées, avec leur date de relevé, sont dans le <a href="comparatif-chatbot-mairie-2026.html">comparatif chatbot mairie 2026</a>.</p>
+
+            <div class="table-wrapper fade-in">
+                <table class="comparatif-table" role="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Famille d’outils</th>
+                            <th scope="col">Son principe</th>
+                            <th scope="col">Sa limite</th>
+                            <th scope="col">À qui elle convient</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Les outils à règles</td>
+                            <td>Chaque question prévue est rattachée à une intention écrite à l’avance, et la réponse est fixe</td>
+                            <td>Hors des phrases prévues, l’outil ne comprend pas&nbsp;; chaque nouveau sujet demande une écriture</td>
+                            <td>Une commune qui veut un parcours court, entièrement maîtrisé, sur peu de sujets</td>
+                        </tr>
+                        <tr>
+                            <td>Les assistants qui répondent à partir de sources</td>
+                            <td>L’outil retrouve la page qui porte l’information au moment de la question et rédige sa réponse à partir d’elle</td>
+                            <td>La qualité tient à celle des sources&nbsp;; sans obligation de citer sa page, une réponse fausse peut paraître juste</td>
+                            <td>Une commune dont le site est tenu à jour et qui veut couvrir large. Marianne, éditée par Civik-ia, est de cette famille</td>
+                        </tr>
+                        <tr>
+                            <td>Les callbots</td>
+                            <td>La même mécanique au téléphone, avec reconnaissance de la parole et voix de synthèse</td>
+                            <td>Aucune page à ouvrir, rien à relire&nbsp;: ce qui a été dit se contrôle plus difficilement</td>
+                            <td>Une commune dont la charge arrive d’abord par le standard</td>
+                        </tr>
+                        <tr>
+                            <td>Les plateformes de relation à l’usager</td>
+                            <td>Un ensemble (demandes, rendez-vous, suivi, statistiques) dont le chatbot est un module parmi d’autres</td>
+                            <td>Le changement porte sur l’organisation de l’accueil entière&nbsp;; la sortie et la récupération des données se vérifient avant de signer</td>
+                            <td>Une ville qui refond son accueil et ses démarches en même temps</td>
+                        </tr>
+                        <tr>
+                            <td>Les bases pré-remplies</td>
+                            <td>Un stock de questions et de réponses communes à toutes les mairies, livré au départ, adapté ensuite</td>
+                            <td>Une réponse générale ne vaut pas pour une commune tant que la règle locale n’y est pas écrite</td>
+                            <td>Une commune qui veut ouvrir vite sur les sujets nationaux, avant de traiter ses règles locales</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pourquoi-text fade-in">
+                <p>Une variante traverse plusieurs familles&nbsp;: des réponses écrites et validées à l’avance, servies telles quelles, sans rédaction par l’IA. Le risque d’erreur de rédaction disparaît&nbsp;; le travail d’écriture et de mise à jour revient à la commune, question par question.</p>
+                <p>Une offre appartient rarement à une seule famille. La question qui compte est l’origine de la réponse servie à l’habitant&nbsp;: une page du site, une fiche écrite à la main, ou la mémoire générale d’un modèle. La grille de lecture plus bas la pose par écrit.</p>
             </div>
         </div>
     </section>
@@ -1334,6 +1506,47 @@
     </section>
 
     <!-- ============================================
+         EXEMPLE D'ECHANGE, COMMUNE FICTIVE (03/12/2026)
+         ============================================ -->
+    <section class="section-comparatif" id="exemple-echange">
+        <div class="container">
+            <h2 class="section-title fade-in">Trois questions à un chatbot de mairie, sur une commune fictive</h2>
+            <p class="section-subtitle fade-in">Les échanges ci-dessous sont construits sur Villeneuve-les-Ormes, la commune fictive de la démonstration. Marianne est en test&nbsp;: aucune commune ne l’a en service, et aucun de ces échanges n’a eu lieu dans une mairie réelle. Ils montrent la forme attendue d’une réponse, la page citée, et le refus quand le site ne publie rien.</p>
+
+            <div class="table-wrapper fade-in">
+                <table class="comparatif-table" role="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Question de l’habitant</th>
+                            <th scope="col">Réponse de Marianne</th>
+                            <th scope="col">Page citée sous la réponse</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bonsoir, comment inscrire mon fils à la cantine pour septembre&nbsp;?</td>
+                            <td>Bonsoir. Les inscriptions à la restauration scolaire se font sur le portail famille jusqu’au 10&nbsp;août. Il vous faut le livret de famille, un justificatif de domicile et l’avis d’imposition pour le calcul du tarif. Le service scolaire répond au 02&nbsp;61&nbsp;91&nbsp;40&nbsp;00</td>
+                            <td>Restauration scolaire, site de la commune, page relue la nuit précédente</td>
+                        </tr>
+                        <tr>
+                            <td>J’ai besoin d’un abri de jardin de 12&nbsp;m², quelle démarche&nbsp;?</td>
+                            <td>Pour un abri de jardin de 5 à 20&nbsp;m², une déclaration préalable de travaux est obligatoire (formulaire Cerfa 13703). Elle est gratuite et vérifie la conformité au plan local d’urbanisme. Au-delà de 20&nbsp;m², c’est un permis de construire</td>
+                            <td>Urbanisme, déclaration préalable, site de la commune, page relue la nuit précédente</td>
+                        </tr>
+                        <tr>
+                            <td>Puis-je réserver la salle des fêtes pour un anniversaire le 31 décembre&nbsp;?</td>
+                            <td>Le site de la commune ne publie pas les conditions de location de la salle des fêtes pour le 31 décembre. Je préfère ne pas inventer la réponse. Le secrétariat de mairie la donne au 02&nbsp;61&nbsp;91&nbsp;40&nbsp;00, du lundi au vendredi de 9&nbsp;h à 12&nbsp;h</td>
+                            <td>Aucune&nbsp;: l’information n’est pas publiée, et Marianne le dit</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="comparatif-disclaimer fade-in">Villeneuve-les-Ormes est une commune fictive. La démonstration répond en direct sur sa base de connaissances&nbsp;: <a href="demo.html" data-cta="exemple-demo">tester la démo</a>.</p>
+        </div>
+    </section>
+
+    <!-- ============================================
          CHATBOT POUR LE SITE DE SA MAIRIE (SEO)
          ============================================ -->
     <section class="section-pourquoi" id="site-mairie">
@@ -1353,11 +1566,36 @@
                 <p>Si votre commune n’a pas de site internet, la page dédiée en tient lieu&nbsp;: elle se partage par QR code et devient souvent le premier service en ligne de la mairie, disponible 24&nbsp;h/24. Le <a href="chatbot-mairie-prix.html">prix d’un chatbot de mairie</a> est conçu pour rester sous le seuil de dispense de procédure. Si votre question porte sur le téléphone, voir <a href="callbot-mairie.html">callbot mairie ou chatbot&nbsp;: que choisir</a>.</p>
             </div>
 
+            <h2 class="section-title fade-in" style="margin-top:56px;">Chatbot du site de la mairie&nbsp;: les pages qu’il lit</h2>
+            <p class="section-subtitle fade-in">Brancher un chatbot sur le site officiel, c’est en faire la source de ses réponses. Le site ne change pas&nbsp;; c’est l’assistant qui le lit.</p>
+            <div class="pourquoi-text fade-in">
+                <p>Aucun développement n’est demandé à la commune ni à son prestataire web. Le chatbot lit les pages publiques du site, en tire sa base de connaissances, et répond sur une page dédiée que la mairie partage. Le site municipal garde ses pages, son outil de publication et son prestataire.</p>
+                <p>Ce que Marianne lit&nbsp;:</p>
+                <ul>
+                    <li><strong>Les pages publiques du site officiel</strong> de la commune, telles qu’elles sont publiées.</li>
+                    <li><strong>Les documents mis en ligne et liés depuis ces pages</strong>&nbsp;: arrêtés, comptes rendus de conseil municipal, règlements, documents d’urbanisme. Sur les actes, les noms et les adresses de particuliers sont masqués avant toute réponse.</li>
+                    <li><strong>Les fiches écrites pendant la mise en service</strong>, avec la mairie, pour ce que le site ne tranche pas, et validées par elle avant l’ouverture.</li>
+                </ul>
+                <p>Ce que Marianne ne lit pas&nbsp;: les espaces privés et les comptes usagers, les logiciels métiers de la mairie, sa messagerie, ses réseaux sociaux, et les sites d’autres collectivités. Une source hors du site, comme service-public.fr ou les numéros d’urgence, se décide avec chaque mairie&nbsp;; quand elle est servie, la réponse signale qu’elle ne vient pas du site de la commune.</p>
+                <p>La fraîcheur suit celle du site. Un site sous WordPress est relu chaque nuit&nbsp;: une page publiée ou modifiée dans la journée entre dans la base le lendemain, sans ressaisie par les agents. Pour les autres outils de publication, dont TYPO3, le lecteur est en test. Si la relecture constate une anomalie de volume, la base de la veille reste servie.</p>
+                <p>Un site incomplet donne donc un chatbot incomplet. Avant d’ouvrir, l’inventaire des sources dit ce que le site publie, ce qu’il ne publie pas, et ce qui reste à écrire&nbsp;: c’est la première des six étapes de la mise en service. La page <a href="base-de-connaissances-mairie.html">base de connaissances d’une mairie</a> détaille ce travail, et la page <a href="/preparer-base-de-donnees-fiable-ia-mairie.html">préparer ses données avant une IA</a> vaut quel que soit l’outil retenu.</p>
+            </div>
+
             <h2 class="section-title fade-in" style="margin-top:56px;">Chatbot pour une ville&nbsp;: quelles différences avec une petite commune</h2>
             <p class="section-subtitle fade-in">Le même moteur, dimensionné selon la population et l’organisation des services.</p>
             <div class="pourquoi-text fade-in">
                 <p>Pour une ville de 5&nbsp;000 à 20&nbsp;000 habitants, le volume de sollicitations change d’échelle&nbsp;: plusieurs services municipaux (état civil, urbanisme, scolaire, technique) reçoivent chacun leurs demandes. Marianne répond pour tous ces services à partir du même site officiel, et la mise en service associe les agents de chaque service à la validation des réponses.</p>
                 <p>Chez Civik-ia, l’abonnement coûte à partir de 69&nbsp;€ HT par mois, selon la taille de la commune. Ce qui fait le <a href="chatbot-mairie-prix.html">prix d’un chatbot de mairie</a> est détaillé sur notre page dédiée. Dans tous les cas, le socle est identique&nbsp;: modèle de Mistral AI, société française, hébergement chez OVHcloud, aucun compte demandé à l’habitant.</p>
+            </div>
+
+            <h2 class="section-title fade-in" style="margin-top:56px;">Chatbot de ville&nbsp;: ce qui change au-delà de 5&nbsp;000 habitants</h2>
+            <p class="section-subtitle fade-in">Trois choses changent avec la taille&nbsp;: le volume des demandes, le nombre de services qui y répondent, la validation des réponses. Le moteur, lui, ne change pas.</p>
+            <div class="pourquoi-text fade-in">
+                <p><strong>Les volumes.</strong> Les retours publiés donnent des ordres de grandeur. Localtis (27 mars 2023) rapporte 500 appels par jour en moyenne au standard d’une ville des Yvelines, Le Monde Informatique (7 septembre 2020) 2&nbsp;500 utilisateurs uniques par mois pour le chatbot d’une ville de Seine-Saint-Denis. Ces chiffres disent ce qu’ils mesurent&nbsp;; ils ne disent pas ce que votre ville recevrait. Comptez vos appels une semaine avant de décider.</p>
+                <p><strong>Les services.</strong> Dans une ville, l’état civil, l’urbanisme, le scolaire, le technique et la vie associative publient chacun leurs pages et reçoivent chacun leurs demandes. Le chatbot répond sur l’ensemble à partir du même site officiel, mais la relecture se répartit&nbsp;: chaque service relit les réponses qui le concernent, et c’est son chef de service qui les valide. La mise en service se cale sur cette organisation, service par service.</p>
+                <p><strong>Le travail préalable.</strong> Marianne a été construite et mesurée sur nos déploiements de test, dont aucun n’est un service ouvert aux habitants. Elle y a lu plus de trois mille pages de sites officiels et plus de six cents actes (arrêtés, délibérations, documents scannés), rédigé plus de dix mille fiches de connaissance, puis répondu à plus de six mille questions de test, dont plus de trois mille réponses relues et jugées avant tout déploiement. Ces chiffres sont des planchers relevés au 13 novembre 2026, ils ne disent rien du travail que demanderait votre commune. Le détail d’une mise en service est sur la <a href="chatbot-mairie-prix.html#mise-en-service">page prix</a>.</p>
+                <p><strong>Le budget.</strong> L’abonnement part de 69&nbsp;€&nbsp;HT par mois et suit la population&nbsp;; la mise en service est facturée une seule fois, à la validation écrite de la version de référence. Ce qui compte pour une ville, c’est le total sur toute la durée du contrat, reconductions comprises, comparé au seuil de 60&nbsp;000&nbsp;€ HT (dispense de procédure, R. 2122-8, depuis le 01/04/2026).</p>
+                <p><strong>La couverture de Marianne aujourd’hui.</strong> La grille publiée va jusqu’à 49&nbsp;999 habitants. Au-delà de 50&nbsp;000 habitants, pour une intercommunalité ou pour un département, Marianne n’est pas proposée en abonnement&nbsp;: le besoin change de nature, et le prix comme le périmètre s’établissent sur devis. La <a href="/mutualiser-ia-intercommunalite-cofinancement.html">mutualisation à l’échelle d’une intercommunalité</a> est traitée à part.</p>
             </div>
 
             <h2 class="section-title fade-in" style="margin-top:56px;">Chatbot pour une collectivité ou un service public</h2>
@@ -1378,6 +1616,112 @@
                 <p>Dans une mairie, «&nbsp;agent municipal&nbsp;» désigne d’abord un fonctionnaire ou un contractuel de la commune. Un agent municipal IA est un programme qui répond par écrit au nom de la mairie, sans prendre de décision et sans remplacer l’agent du guichet. Il n’instruit aucun dossier et ne délivre aucun acte.</p>
                 <p>Un <a href="guichet-citoyen-ia.html">guichet citoyen IA</a> est la forme de ces outils qui s’engage sur ses sources&nbsp;: il répond à partir des sources officielles de la mairie, cite la page de chaque réponse et dit quand il ne sait pas. Marianne, de Civik-ia, est conçue ainsi, pour les habitants. L’espace mairie, réservé aux agents et aux élus, n’est pas encore ouvert.</p>
                 <p>Le mot «&nbsp;agent&nbsp;» a aussi pris un sens technique&nbsp;: un programme d’IA qui enchaîne des actions seul, comme remplir un formulaire ou envoyer un courriel. Marianne n’agit pas ainsi&nbsp;: elle répond et donne sa source, et les démarches restent faites par l’habitant ou par la mairie.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         AGENT CONVERSATIONNEL DE MAIRIE (03/12/2026)
+         ============================================ -->
+    <section class="section-criteres" id="agent-conversationnel-mairie">
+        <div class="container">
+            <h2 class="section-title fade-in">Agent conversationnel de mairie&nbsp;: les questions à poser avant de s’y fier</h2>
+            <p class="section-subtitle fade-in">Agent conversationnel de mairie et chatbot de mairie désignent le même objet&nbsp;: un programme qui répond par écrit, au nom de la commune, à partir de ce qu’elle publie. Les six questions ci-dessous valent pour l’habitant qui s’en sert comme pour la mairie qui le choisit.</p>
+
+            <div class="pourquoi-text fade-in">
+                <p>Un agent conversationnel de mairie donne une information déjà publiée&nbsp;: un horaire, une pièce à fournir, une date limite, le service à joindre. Il n’instruit aucun dossier et ne délivre aucun acte. Les mêmes outils se vendent aussi sous les noms d’assistant virtuel, de robot conversationnel ou d’agent de dialogue&nbsp;; ce qui les sépare tient à l’origine de leurs réponses.</p>
+                <p>Une réponse d’agent conversationnel vous dit ce que la commune publie. Elle ne vaut ni décision, ni accusé de réception, ni engagement de la mairie. Pour un dossier, l’interlocuteur reste le service compétent.</p>
+            </div>
+
+            <div class="criteres-grid">
+                <div class="critere-card fade-in">
+                    <h3>D’où vient la réponse, et de quand</h3>
+                    <p>Un agent conversationnel de mairie utile donne la page qui porte l’information, et la date à laquelle elle a été lue. Chez Civik-ia, Marianne répond à partir du site officiel de la commune et cite la page de chaque réponse&nbsp;; un site sous WordPress est relu chaque nuit, et pour les autres outils de publication, dont TYPO3, le lecteur est en test. Une réponse sans page citée ne se vérifie pas.</p>
+                </div>
+                <div class="critere-card fade-in">
+                    <h3>Les demandes qu’il traite</h3>
+                    <p>Horaires et contacts, état civil, collecte des déchets, scolaire et périscolaire, urbanisme, vie associative, salles et agenda, aides et solidarité&nbsp;: les thèmes couverts sont ceux que la commune publie. Un agent conversationnel de mairie oriente sur ces sujets. Il ne remplit pas un formulaire à votre place, ne prend pas de rendez-vous et ne suit pas un dossier personnel.</p>
+                </div>
+                <div class="critere-card fade-in">
+                    <h3>Joindre un agent de la mairie</h3>
+                    <p>Demandez comment on sort du dialogue. Marianne indique le service à joindre et la marche à suivre publiée par la commune&nbsp;; elle ne transfère pas vers un agent en direct, et le dire ainsi évite une attente inutile. D’autres outils proposent un relais vers un agent pendant les heures d’ouverture&nbsp;: faites-le montrer pendant la démonstration.</p>
+                </div>
+                <div class="critere-card fade-in">
+                    <h3>Le bon canal pour vos pièces</h3>
+                    <p>Une pièce d’identité, un avis d’imposition, un numéro de dossier n’ont pas à être écrits dans un dialogue. Marianne ne demande ni compte ni nom, et les questions reconnues comme portant sur un thème sensible ne sont pas écrites dans la base. Pour transmettre une pièce, passez par le guichet, le courrier ou le service en ligne indiqué par la commune. La page <a href="/donnees-a-ne-pas-envoyer-ia-mairie.html">les données à ne pas envoyer à une IA</a> détaille ce point.</p>
+                </div>
+                <div class="critere-card fade-in">
+                    <h3>Les cas où la mairie reste l’interlocuteur</h3>
+                    <p>Une situation particulière, un litige, un délai qui court, une pièce manquante dans un dossier déposé&nbsp;: la réponse dépend alors du dossier, pas de la page du site. Un agent conversationnel de mairie répond sur la règle générale et passe à côté de l’exception. Quand la décision vous engage, appelez ou passez en mairie.</p>
+                </div>
+                <div class="critere-card fade-in">
+                    <h3>Vérifier une réponse soi-même</h3>
+                    <p>Quatre gestes suffisent. Posez une question dont vous connaissez la réponse, ouvrez la page citée, regardez sa date, puis reposez la même question autrement. Si la réponse change sans que la page ait changé, l’outil rédige au lieu de citer.</p>
+                </div>
+            </div>
+
+            <div class="pourquoi-text fade-in">
+                <p>Côté mairie, ces questions reviennent à l’achat, et elles se posent par écrit au fournisseur. La grille de lecture plus haut les reprend ligne par ligne&nbsp;; la méthode pour juger les réponses avant l’ouverture est sur la page <a href="/tester-un-chatbot-de-mairie.html">tester un chatbot de mairie</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CHATBOT PUBLIC OU ASSISTANT INTERNE (03/12/2026)
+         ============================================ -->
+    <section class="section-comparatif" id="public-ou-interne">
+        <div class="container">
+            <h2 class="section-title fade-in">Chatbot public ou assistant interne aux agents</h2>
+            <p class="section-subtitle fade-in">Deux outils différents sont vendus sous le même mot. Le premier répond aux habitants, le second aide les agents dans leur travail. Ils n’ont ni les mêmes sources, ni les mêmes données, ni le même responsable de la réponse.</p>
+
+            <div class="table-wrapper fade-in">
+                <table class="comparatif-table" role="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Point de comparaison</th>
+                            <th scope="col">Chatbot public, pour les habitants</th>
+                            <th scope="col">Assistant interne, pour les agents</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Qui pose les questions</td>
+                            <td>Les habitants, sans compte ni rendez-vous, à toute heure</td>
+                            <td>Les agents et les élus, depuis leur poste, pendant le service</td>
+                        </tr>
+                        <tr>
+                            <td>Les sources</td>
+                            <td>Ce que la commune publie&nbsp;: pages du site officiel, documents mis en ligne, actes</td>
+                            <td>Les documents de travail&nbsp;: procédures, modèles de courrier, notes, dossiers en cours</td>
+                        </tr>
+                        <tr>
+                            <td>Les données en jeu</td>
+                            <td>La question écrite par l’habitant, sans nom ni compte demandé</td>
+                            <td>Des pièces d’instruction, souvent nominatives, couvertes par le RGPD et le secret professionnel</td>
+                        </tr>
+                        <tr>
+                            <td>Qui valide les réponses</td>
+                            <td>Les agents de la mairie, avant l’ouverture aux habitants, puis sur les vraies questions</td>
+                            <td>L’agent qui lit, à chaque usage&nbsp;: la réponse reste un brouillon jusqu’à sa relecture</td>
+                        </tr>
+                        <tr>
+                            <td>En cas de doute</td>
+                            <td>L’outil dit que le site ne publie pas l’information et oriente vers la mairie</td>
+                            <td>L’agent retourne à la source et tranche&nbsp;; rien ne sort sous l’en-tête de la mairie sans lui</td>
+                        </tr>
+                        <tr>
+                            <td>Le risque principal</td>
+                            <td>Une réponse fausse lue par un habitant, en public, sans témoin</td>
+                            <td>Un brouillon erroné signé par la commune, ou une pièce sensible envoyée à un outil hors de son cadre</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pourquoi-text fade-in">
+                <p>Le choix se fait sur le problème à régler. Pour alléger le standard et l’accueil, c’est le chatbot public&nbsp;: les questions répétitives trouvent leur réponse sans passer par un agent. Pour gagner du temps sur la rédaction et la recherche dans les procédures, c’est l’assistant interne, avec un cadre écrit sur ce qui peut y être déposé. Une commune peut ouvrir les deux&nbsp;; l’un ne fait pas le travail de l’autre.</p>
+                <p>Pour une petite commune, le chatbot public se mesure avant l’ouverture et se corrige sur les vraies questions. L’assistant interne demande, lui, une règle écrite sur les documents autorisés, relue avec le délégué à la protection des données. Les <a href="/outils-ia-secretaire-de-mairie.html">outils d’IA pour une secrétaire de mairie</a> sont traités sur une page dédiée.</p>
+                <p>Chez Civik-ia, Marianne est un chatbot public, pour les habitants. L’espace mairie, tableau de bord de la commune, n’est pas encore ouvert. Civik-ia n’édite pas d’assistant de rédaction pour les agents.</p>
             </div>
         </div>
     </section>
@@ -1428,6 +1772,146 @@
                     </div>
                     <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
                         <span itemprop="text">Non. Le chatbot prend en charge les questions répétitives qui représentent une grande part des sollicitations&nbsp;: horaires, déchets, urbanisme, pièces à fournir. Les agents sont ainsi libérés pour se concentrer sur l’accueil social, l’accompagnement des personnes fragiles et les dossiers complexes qui nécessitent un contact humain. C’est un outil de soutien, pas de remplacement.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Que se passe-t-il quand le chatbot ne sait pas répondre&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Il doit le dire. Marianne est conçue pour répondre que le site de la commune ne publie pas l’information, et pour indiquer comment joindre la mairie, sans compléter avec la mémoire générale du modèle. Un outil qui trouve toujours quelque chose à répondre est un outil qui invente&nbsp;: demandez à voir ce refus pendant la démonstration.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Un chatbot de mairie peut-il se tromper sur une démarche&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Oui. La CNIL rappelle que ces systèmes «&nbsp;peuvent générer des résultats inexacts qui peuvent, pourtant, paraître plausibles&nbsp;» (<a href="https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">questions-réponses du 18 juillet 2024</a>). D’où la page citée sous chaque réponse de Marianne, que vous pouvez ouvrir et lire. Avant l’ouverture aux habitants, 300 questions de test sont jugées contre leur page source, et les erreurs trouvées sont corrigées puis remesurées.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Le chatbot peut-il se connecter aux logiciels de la mairie&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Marianne lit le site officiel de la commune et les documents qui y sont publiés. Elle ne se connecte ni au logiciel d’état civil, ni à la gestion de la relation usager, ni à la messagerie de la mairie. Un habitant ne peut donc pas y suivre l’avancement de son dossier personnel&nbsp;: il est orienté vers le service qui le traite.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Le chatbot peut-il enregistrer un signalement&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Marianne ne l’enregistre pas. Elle indique le service à joindre et la marche à suivre publiée par la commune, un formulaire en ligne ou un numéro. Le dépôt du signalement se fait par les canaux de la mairie, qui en garde la trace et la réponse.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Le chatbot est-il accessible à tous&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Marianne s’utilise sans compte, sans inscription et sans application à installer, sur téléphone comme sur ordinateur. Les réponses sont en texte, lisible et copiable, avec le lien de la page citée. Une commune soumise au référentiel général d’amélioration de l’accessibilité demande au fournisseur sa déclaration et son audit, pour le chatbot comme pour le reste de son site.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Peut-on utiliser un assistant d’IA généraliste comme chatbot de mairie&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Un assistant généraliste répond à partir de ce qu’il a appris et de ce qu’il trouve en ligne, sans périmètre fixé par la commune. Il cite rarement la page municipale qui fait foi, et personne ne valide ses réponses avant qu’un habitant les lise. Pour un service rendu au nom de la mairie, le périmètre des sources, le refus et la validation s’écrivent avant l’ouverture.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Faut-il entraîner un modèle avec les données de la commune&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Non. Marianne retrouve la page au moment de la question et rédige sa réponse à partir d’elle&nbsp;: le modèle n’est pas entraîné sur les documents de la commune. Une page corrigée aujourd’hui donne une réponse corrigée dès la relecture suivante, sans réentraînement et sans ressaisie par les agents.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Le chatbot enregistre-t-il mes questions&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Marianne ne demande ni compte ni nom. Les questions reconnues comme portant sur un thème sensible ne sont pas écrites dans la base&nbsp;; le texte des autres en est effacé au bout de 90 jours. La mairie, responsable du traitement, décide de ce qui est conservé avec son délégué à la protection des données, et l’écrit dans son registre.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Que faire si le chatbot donne deux réponses différentes&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Ouvrez les pages citées sous les deux réponses. La page de la commune fait foi&nbsp;; le chatbot ne fait que la reprendre. Si les deux pages se contredisent, signalez-le à la mairie&nbsp;: elle tranche et corrige sa source, et la réponse suit. La page <a href="/sources-officielles-mairie-quelle-source-fait-foi.html">quelle source officielle fait foi</a> dit laquelle l’emporte.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Une réponse du chatbot remplace-t-elle un courrier officiel&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Non. Une réponse est une information publiée&nbsp;: elle ne décide rien. Elle ne vaut ni accusé de réception, ni autorisation, ni engagement de la commune, et elle ne fait courir aucun délai. Pour une demande qui ouvre un droit, le courrier, le téléservice ou le guichet restent la voie.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Quelle est la différence entre un chatbot et un callbot&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Le chatbot répond par écrit, le callbot au téléphone, par la parole. L’écrit laisse une trace et une page à ouvrir&nbsp;; la parole convient aux appels qui arrivent pendant et hors des heures d’ouverture. Le choix se fait sur la charge à alléger, le standard ou le guichet. La page <a href="callbot-mairie.html">callbot mairie ou chatbot&nbsp;: que choisir</a> compare les deux.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Peut-on tester un chatbot de mairie avant de s’engager&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Oui, et c’est le moment où l’on juge. Demandez une démonstration sur les pages de votre commune, avec des questions choisies par vos agents&nbsp;: une dont vous connaissez la réponse, une règle locale qui surprend, une à laquelle le site ne répond pas. La démonstration de Marianne tourne sur une commune fictive, sans inscription.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Un chatbot de mairie est-il utile dans une commune de 500 habitants&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Le nombre d’appels répétitifs et les heures d’ouverture pèsent plus que la population. Dans une commune où la mairie ouvre deux demi-journées par semaine, l’habitant qui cherche un horaire ou une pièce à fournir le soir n’a personne à joindre. L’abonnement commence à 69&nbsp;€&nbsp;HT par mois. La page <a href="/chatbot-commune-rurale.html">chatbot pour une commune rurale</a> traite ce cas.</span>
+                    </div>
+                </div>
+
+                <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="faq-question" itemprop="name" onclick="toggleFaq(this.parentElement)" role="button" tabindex="0" aria-expanded="false">
+                        <span>Un chatbot de mairie fonctionne-t-il sans site internet&nbsp;?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </div>
+                    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <span itemprop="text">Oui. La page dédiée tient alors lieu de site&nbsp;: elle se partage par lien, par QR code et dans le bulletin municipal. Les informations de la commune sont écrites en fiches pendant la mise en service, avec la mairie, puis validées par elle avant l’ouverture aux habitants.</span>
                     </div>
                 </div>
 
@@ -1501,7 +1985,7 @@
 <nav class="cc-pied__col cc-pied__guides" aria-labelledby="cc-pied-guides"><h2 id="cc-pied-guides">Guides pour les mairies</h2><ul><li><a href="/guichet-citoyen-ia.html">Guichet citoyen IA, la définition</a></li><li><a href="/chatbot-mairie.html" aria-current="page">Le guide du chatbot de mairie</a></li><li><a href="/chatbot-mairie-prix.html">Prix d’un chatbot de mairie</a></li><li><a href="/chatbot-mairie-gratuit.html">Existe-t-il un chatbot gratuit&nbsp;?</a></li><li><a href="/comparatif-chatbot-mairie-2026.html">Comparatif 2026</a></li><li><a href="/chatbot-commune-rurale.html">Chatbot de commune rurale</a></li><li><a href="/callbot-mairie.html">Callbot ou chatbot</a></li><li><a href="/financement-ia-collectivite.html">Financer l’IA de sa commune</a></li><li><a href="/guide-rgpd-ia-collectivites.html">RGPD et IA en collectivité</a></li><li><a href="/ia-souveraine-mairie-mistral.html">IA souveraine en mairie</a></li><li><a href="/reduire-appels-mairie-chatbot-ia.html">Réduire les appels en mairie</a></li><li><a href="/outils-ia-secretaire-de-mairie.html">Outils IA du secrétariat de mairie</a></li><li><a href="/logiciel-mairie-petite-commune.html">Logiciel de petite commune</a></li><li><a href="/demarches-en-ligne-commune.html">Démarches en ligne d’une commune</a></li><li><a href="/comment-communiquer-avec-ses-citoyens.html">Communiquer avec ses citoyens</a></li><li><a href="/livre-blanc.html">Livre blanc, l’IA en mairie</a></li><li><a href="/guides.html">Tous les guides</a></li></ul></nav>
 <nav class="cc-pied__col" aria-labelledby="cc-pied-ecrire"><h2 id="cc-pied-ecrire">Nous écrire</h2><ul><li><a href="mailto:contact@civik-ia.fr">contact@civik-ia.fr</a></li><li><a href="mailto:thibaut.harang@civik-ia.fr">thibaut.harang@civik-ia.fr</a></li><li><a href="https://www.linkedin.com/in/thibaut-harang/" target="_blank" rel="noopener">LinkedIn de Thibaut Harang</a></li><li><a href="/aide.html">Centre d’aide</a></li></ul></nav>
 </div>
-<div class="cc-pied__bande"><p class="cc-pied__officiel">© 2026 Civik-ia · SASU au capital de 1&nbsp;000&nbsp;€ · SIREN 103&nbsp;568&nbsp;416 · RCS Narbonne</p><ul class="cc-pied__legal" aria-label="Informations légales"><li><a href="/legal/conditions-utilisation.html">Mentions légales et conditions d’utilisation</a></li><li><a href="/legal/politique-confidentialite.html">Confidentialité</a></li><li><a href="/legal/conditions-generales-vente.html">CGV</a></li><li><a href="/legal/conformite-rgpd.html">RGPD</a></li><li><a href="/legal/accessibilite-rgaa.html">Accessibilité</a></li><li><button type="button" data-cookies-gerer>Gérer les cookies</button></li></ul></div>
+<div class="cc-pied__bande"><p class="cc-pied__officiel">© 2026 Civik-ia · SASU · SIREN 103&nbsp;568&nbsp;416 · RCS Narbonne · capital social de 1&nbsp;000&nbsp;€</p><ul class="cc-pied__legal" aria-label="Informations légales"><li><a href="/legal/conditions-utilisation.html">Mentions légales et conditions d’utilisation</a></li><li><a href="/legal/politique-confidentialite.html">Confidentialité</a></li><li><a href="/legal/conditions-generales-vente.html">CGV</a></li><li><a href="/legal/conformite-rgpd.html">RGPD</a></li><li><a href="/legal/accessibilite-rgaa.html">Accessibilité</a></li><li><button type="button" data-cookies-gerer>Gérer les cookies</button></li></ul></div>
 </footer>
 <!-- /pied-commun -->
 

@@ -72,7 +72,7 @@ const PAGES = [
   ['chatbot-commune-rurale.html', { ...PRODUIT, article: RELU_23_10_NUIT, barre: { ouverture: /<nav aria-label="Navigation principale" role="navigation">/, retirer: ['    <!-- Mobile overlay -->\n    ' + OVERLAY + '\n'] } }],
   ['chatbot-mairie-gratuit.html', { ...GUIDE, article: RELU_23_10 }],
   ['chatbot-mairie-prix.html', { ...PRODUIT, barre: { ouverture: /<nav aria-label="Navigation principale" role="navigation">/, retirer: ['    <!-- Mobile overlay -->\n    ' + OVERLAY + '\n'] } }],
-  ['chatbot-mairie.html', { ...PRODUIT, article: RELU_23_10_NUIT, barre: { ouverture: /<nav aria-label="Navigation principale" role="navigation">/, retirer: ['    ' + OVERLAY + '\n'] } }],
+  ['chatbot-mairie.html', { ...PRODUIT, article: { ...RELU_23_10_NUIT, relu: '03/12/2026' }, barre: { ouverture: /<nav aria-label="Navigation principale" role="navigation">/, retirer: ['    ' + OVERLAY + '\n'] } }],   // sept blocs du 03/12/2026 relus par Thibaut Harang, déclaré en session le 03/12/2026
   ['comment-communiquer-avec-ses-citoyens.html', { ...GUIDE, article: RELU_23_10 }],
   ['comparatif-chatbot-mairie-2026.html', { ...GUIDE, article: RELU_23_10 }],
   ['demarches-en-ligne-commune.html', { ...GUIDE, article: RELU_23_10 }],

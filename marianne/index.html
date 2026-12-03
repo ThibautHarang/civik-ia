@@ -46,15 +46,16 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "Organization", "@id": "https://civik-ia.fr/#organisation",
   "name": "Civik-ia",
   "legalName": "Civik-ia SASU",
   "url": "https://civik-ia.fr",
-  "logo": "https://civik-ia.fr/assets/logo-civik-ia-complet.png",
+  "logo": "https://civik-ia.fr/assets/icones/icon-512.png",
   "sameAs": [
     "https://www.linkedin.com/company/civik-ia/",
-    "https://www.facebook.com/61576248676403/",
     "https://x.com/Civik_ia",
+    "https://www.instagram.com/civik_ia/",
+    "https://www.facebook.com/61576248676403/",
     "https://annuaire-entreprises.data.gouv.fr/entreprise/103568416"
   ],
   "description": "Éditeur français de solutions d'intelligence artificielle pour les collectivités territoriales.",
@@ -88,7 +89,7 @@
   "applicationSubCategory": "Chatbot IA pour collectivités territoriales",
   "operatingSystem": "Web",
   "creator": {
-    "@type": "Organization",
+    "@type": "Organization", "@id": "https://civik-ia.fr/#organisation",
     "name": "Civik-ia",
     "url": "https://civik-ia.fr"
   },
@@ -122,7 +123,7 @@
   "@type": "Service",
   "serviceType": "Chatbot IA pour collectivités territoriales",
   "name": "Marianne, chatbot IA pour mairies et collectivités",
-  "provider": { "@type": "Organization", "name": "Civik-ia", "url": "https://civik-ia.fr" },
+  "provider": { "@type": "Organization", "@id": "https://civik-ia.fr/#organisation", "name": "Civik-ia", "url": "https://civik-ia.fr" },
   "areaServed": { "@type": "Country", "name": "France" },
   "audience": { "@type": "Audience", "audienceType": "Mairies, EPCI, collectivités territoriales" }
 }
@@ -795,6 +796,8 @@ html.scrub .hero--fin .hero__passer{visibility:hidden}
 .sym--pm{background:rgba(244,162,97,.2);color:var(--or-txt)}
 .vs__leg{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;font-size:13px;color:var(--encre-2);margin-top:18px}
 .vs__leg span{display:inline-flex;align-items:center;gap:8px}
+.vs__renvoi{font-size:14px;color:var(--encre-2);line-height:1.6;text-align:center;margin:16px auto 0;max-width:56ch}
+.vs__renvoi a{color:var(--bleu);text-decoration:underline;text-underline-offset:3px}
 .vs__leg .sym{width:22px;height:22px;font-size:12px}
 .vs__plus{text-align:center;margin-top:22px}
 
@@ -1627,6 +1630,7 @@ html.js:not(.anim-non) .rv.vu{opacity:1;transform:none}
       </table>
     </div>
     <p class="vs__leg"><span><span class="sym sym--oui" aria-hidden="true">✓</span>inclus</span><span><span class="sym sym--pm" aria-hidden="true">±</span>partiel, en option ou selon&nbsp;éditeur</span><span><span class="sym sym--non" aria-hidden="true">✗</span>pas prévu pour&nbsp;cela</span><span>Lecture par grandes familles d'outils du marché&nbsp;2026</span></p>
+    <p class="vs__renvoi">Les critères à vérifier avant de choisir un <a href="/chatbot-mairie.html">chatbot de mairie</a> sont détaillés dans le guide, avec les questions à poser à un fournisseur.</p>
     <p class="vs__plus"><a class="lien" href="/comparatif-chatbot-mairie-2026.html">Voir le comparatif nominatif détaillé (dydu, Citia, PanneauPocket,&nbsp;Generia)</a></p>
   </div>
 </section>

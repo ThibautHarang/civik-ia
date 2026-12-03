@@ -273,25 +273,9 @@
       method: 'GET',
       timeout: 5000,
       expect: 200
-    },
-    {
-      id: 'page-signaler',
-      name: 'Page wizard signalement',
-      desc: 'civik-ia.fr/signaler/{commune}',
-      url: SITE_BASE + '/signaler/demo-villeneuve-les-ormes-36999',
-      method: 'GET',
-      timeout: 5000,
-      expect: 200
-    },
-    {
-      id: 'page-suivi',
-      name: 'Pages de suivi citoyen',
-      desc: 'civik-ia.fr/suivi/{token} + suivi-demarche',
-      url: SITE_BASE + '/suivi/ping-token-inexistant',
-      method: 'GET',
-      timeout: 5000,
-      expect: 200 // suivi.html servi en SPA fallback
     }
+    // Pages de signalement et de suivi citoyen retirées le 03/12/2026 (décision de Thibaut) :
+    // signaler.html, suivi.html, suivi-demarche.html et signer-demarche.html ne sont plus servies.
   ];
 
   // ============================================
